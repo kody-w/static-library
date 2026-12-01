@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:19:36Z",
+  "generated_at": "2026-12-01T10:47:34Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -877,6 +877,12 @@
       "full_name": "kody-w/hackernews",
       "description": null,
       "html_url": "https://github.com/kody-w/hackernews"
+    },
+    {
+      "name": "hatch-brainstem",
+      "full_name": "kody-w/hatch-brainstem",
+      "description": "Hatch your own Brainstem: your AI as files you own",
+      "html_url": "https://github.com/kody-w/hatch-brainstem"
     },
     {
       "name": "heimdall",
