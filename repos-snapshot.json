@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:56:24Z",
+  "generated_at": "2026-12-07T21:48:21Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -895,6 +895,12 @@
       "full_name": "kody-w/hello-world-ruby-q-000",
       "description": null,
       "html_url": "https://github.com/kody-w/hello-world-ruby-q-000"
+    },
+    {
+      "name": "hollybrook-open-courtside",
+      "full_name": "kody-w/hollybrook-open-courtside",
+      "description": "Hollybrook Open: a live pixel-art tennis final in one offline HTML file.",
+      "html_url": "https://github.com/kody-w/hollybrook-open-courtside"
     },
     {
       "name": "holodex",
