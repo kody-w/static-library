@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T05:38:48Z",
+  "generated_at": "2026-12-09T20:43:46Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -295,6 +295,12 @@
       "full_name": "kody-w/brainstem-bootcamp",
       "description": "Build the agent on your laptop. Then ship it to Copilot Studio. The on-device launchpad the Microsoft AI stack is missing \u2014 plus the bootcamp that gets you through it in two hours.",
       "html_url": "https://github.com/kody-w/brainstem-bootcamp"
+    },
+    {
+      "name": "brainstem-controllers",
+      "full_name": "kody-w/brainstem-controllers",
+      "description": "RAPP paper part 5: Brainstem controllers. Every job ends as an agent file with a checked action, and the record it leaves is where the next run starts.",
+      "html_url": "https://github.com/kody-w/brainstem-controllers"
     },
     {
       "name": "brainstem-copilot",
