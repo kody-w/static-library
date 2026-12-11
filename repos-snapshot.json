@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T03:20:54Z",
+  "generated_at": "2026-12-11T20:45:55Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -1105,6 +1105,12 @@
       "full_name": "kody-w/mabl",
       "description": "The modular assistant for PenumbraOS, designed for the Humane Ai Pin",
       "html_url": "https://github.com/kody-w/mabl"
+    },
+    {
+      "name": "many-minds",
+      "full_name": "kody-w/many-minds",
+      "description": "RAPP paper, part 6: Many Minds, One Record. Many AIs share one computer: own rooms, one book, static calls.",
+      "html_url": "https://github.com/kody-w/many-minds"
     },
     {
       "name": "mars-barn",
