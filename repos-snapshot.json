@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:45:41Z",
+  "generated_at": "2026-12-15T04:58:58Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -2881,6 +2881,12 @@
       "full_name": "kody-w/RAR",
       "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
       "html_url": "https://github.com/kody-w/RAR"
+    },
+    {
+      "name": "rar-keeper",
+      "full_name": "kody-w/rar-keeper",
+      "description": "Install once and every agent and Brainstem on your computer stays filed in a RAR by itself. Headless, AI-first, MCP.",
+      "html_url": "https://github.com/kody-w/rar-keeper"
     },
     {
       "name": "raw_wasm",
