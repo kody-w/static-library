@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:48:09Z",
+  "generated_at": "2026-12-19T14:03:59Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -1057,6 +1057,12 @@
       "full_name": "kody-w/look-loop",
       "description": "Hands off. Sound on. A privacy-first facial-geometry browser instrument.",
       "html_url": "https://github.com/kody-w/look-loop"
+    },
+    {
+      "name": "looking-glass",
+      "full_name": "kody-w/looking-glass",
+      "description": "Looking Glass \u00b7 Six hands-on discoveries and the public QQDRILL field journal",
+      "html_url": "https://github.com/kody-w/looking-glass"
     },
     {
       "name": "LPTHW",
