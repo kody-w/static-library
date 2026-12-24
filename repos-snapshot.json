@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T03:12:17Z",
+  "generated_at": "2026-12-24T11:24:20Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -2719,6 +2719,12 @@
       "full_name": "kody-w/rappvision-creature-office-hours",
       "description": "Creature Office Hours \u2014 paired RAPP Vision film and live replay",
       "html_url": "https://github.com/kody-w/rappvision-creature-office-hours"
+    },
+    {
+      "name": "rappvision-double-jump",
+      "full_name": "kody-w/rappvision-double-jump",
+      "description": "Rappter Plays Double Jump: a RAPP Vision channel (films and live replays)",
+      "html_url": "https://github.com/kody-w/rappvision-double-jump"
     },
     {
       "name": "rappvision-field-notes",
