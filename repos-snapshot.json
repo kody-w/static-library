@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T11:24:20Z",
+  "generated_at": "2026-12-24T18:40:52Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -2725,6 +2725,12 @@
       "full_name": "kody-w/rappvision-double-jump",
       "description": "Rappter Plays Double Jump: a RAPP Vision channel (films and live replays)",
       "html_url": "https://github.com/kody-w/rappvision-double-jump"
+    },
+    {
+      "name": "rappvision-double-jump-films",
+      "full_name": "kody-w/rappvision-double-jump-films",
+      "description": "Films for Rappter Plays Double Jump, a RAPP Vision channel (raw files, pinned links)",
+      "html_url": "https://github.com/kody-w/rappvision-double-jump-films"
     },
     {
       "name": "rappvision-field-notes",
