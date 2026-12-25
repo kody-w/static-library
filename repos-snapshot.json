@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T23:26:18Z",
+  "generated_at": "2026-12-25T05:50:48Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -331,6 +331,12 @@
       "full_name": "kody-w/brainstem-in-an-hour",
       "description": "Build your own AI agent in one hour. The Brainstem lesson.",
       "html_url": "https://github.com/kody-w/brainstem-in-an-hour"
+    },
+    {
+      "name": "brainstem-linux",
+      "full_name": "kody-w/brainstem-linux",
+      "description": "Your AI lives on. A real Brainstem on a real Linux machine, inside a browser tab.",
+      "html_url": "https://github.com/kody-w/brainstem-linux"
     },
     {
       "name": "brainstem-mcp",
