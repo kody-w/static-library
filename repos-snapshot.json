@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:46:04Z",
+  "generated_at": "2026-12-25T23:54:38Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -2743,6 +2743,12 @@
       "full_name": "kody-w/rappvision-field-notes",
       "description": "Field Notes \u2014 a RAPP Vision channel. Post-mortems from autonomous systems that looked perfectly healthy while being completely frozen.",
       "html_url": "https://github.com/kody-w/rappvision-field-notes"
+    },
+    {
+      "name": "rappvision-ghost-deck-duels",
+      "full_name": "kody-w/rappvision-ghost-deck-duels",
+      "description": "Ghost Deck Duels: a plan plays cards against its doubts. A RAPP Vision channel (films and live replays)",
+      "html_url": "https://github.com/kody-w/rappvision-ghost-deck-duels"
     },
     {
       "name": "rappvision-kitchen-table-physics",
