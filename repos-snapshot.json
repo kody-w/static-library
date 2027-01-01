@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:39:21Z",
+  "generated_at": "2027-01-01T00:23:59Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -1243,6 +1243,12 @@
       "full_name": "kody-w/obsidian-binder",
       "description": "An Obsidian vault that IS a RAPPcards binder. Karpathy-style second brain meets federated card protocol.",
       "html_url": "https://github.com/kody-w/obsidian-binder"
+    },
+    {
+      "name": "on-rails",
+      "full_name": "kody-w/on-rails",
+      "description": "RAPP paper, part 7: a recorded chat becomes a fixed workflow, and the small model on the device only fills in the blanks",
+      "html_url": "https://github.com/kody-w/on-rails"
     },
     {
       "name": "openrappter",
