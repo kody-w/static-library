@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:23:59Z",
+  "generated_at": "2027-01-01T08:08:24Z",
   "source": "https://api.github.com/users/kody-w/repos (harvested by CI, not the browser)",
   "repos": [
     {
@@ -3079,6 +3079,12 @@
       "full_name": "kody-w/skyward",
       "description": "SKYWARD - a single-file procedural WebGL2 flight demo (zero assets, zero network)",
       "html_url": "https://github.com/kody-w/skyward"
+    },
+    {
+      "name": "small-enough-to-hold",
+      "full_name": "kody-w/small-enough-to-hold",
+      "description": "RAPP paper, part 8: one mind can hold the core, everything else is a file you pick up and put down",
+      "html_url": "https://github.com/kody-w/small-enough-to-hold"
     },
     {
       "name": "SMSAssistant",
